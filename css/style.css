@@ -1,0 +1,395 @@
+
+/* ========================================
+   Design Tokens
+======================================== */
+
+:root {
+    /* Font families */
+    --site-font-body: "Barlow", system-ui, "Segoe UI", Roboto, Helvetica, Arial,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+
+    --site-font-heading: "Space Grotesk", system-ui, "Segoe UI", Roboto, Helvetica, Arial,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+
+    --site-font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+
+    /* Font sizes */
+    --site-fs-base: 1.6rem;
+
+    /* Heading font sizes */
+    --site-fs-h1: clamp(3.2rem, 2.2608rem + 2.6087vw, 5.6rem);
+    --site-fs-h2: clamp(2.8rem, 2.3304rem + 1.3043vw, 4rem);
+    --site-fs-h3: clamp(2.4rem, 2.08688rem + 0.8696vw, 3.2rem);
+    --site-fs-h4: clamp(2.2rem, 2.12176rem + 0.2174vw, 2.4rem);
+    --site-fs-h5: clamp(1.8rem, 1.72176rem + 0.2174vw, 2rem);
+    --site-fs-h6: 1.6rem;
+
+    /* Font weights */
+    --site-fw-regular: 400;
+    --site-fw-medium: 500;
+    --site-fw-semibold: 600;
+    --site-fw-bold: 700;
+
+    --site-fw-body: var(--site-fw-regular);
+    --site-fw-heading: var(--site-fw-bold);
+
+    /* Line heights */
+    --site-lh-base: 1.6;
+    --site-lh-heading: 1.2;
+
+    /* Brand colors */
+    --site-color-primary: #26a653;
+    --site-color-primary-contrast: #0a120e;
+    --site-color-secondary: #7cf56b;
+    --site-color-secondary-contrast: #0a120e;
+    --site-color-accent: #1c8b42;
+
+    /* Text colors */
+    --site-color-text: #0e1a12;
+    --site-color-text-muted: #4f5e55;
+    --site-color-heading: #0e1a12;
+
+    /* Link colors */
+    --site-color-link: #146b33;
+    --site-color-link-hover: #1c8b42;
+
+    /* Surface colors */
+    --site-color-bg: #f4f6f3;
+    --site-color-bg-alt: #ffffff;
+    --site-color-border: #e4e8e1;
+
+    /* Semantic colors */
+    --site-color-success: #1c8b42;
+    --site-color-success-bg: #d7f0e0;
+
+    --site-color-warning: #8f5a00;
+    --site-color-warning-bg: #fdf0d5;
+
+    --site-color-error: #b23a2b;
+    --site-color-error-bg: #fbe3dc;
+
+    --site-color-info: #11698e;
+    --site-color-info-bg: #ddeff7;
+
+    /* Dark palette */
+    --site-color-dark: #0a120e;
+    --site-color-dark-accent: #7cf56b;
+    --site-color-dark-muted: #9aa79e;
+
+    /* Spacing */
+    --site-space-xs: 4px;
+    --site-space-sm: 8px;
+    --site-space-md: 16px;
+    --site-space-lg: 24px;
+    --site-space-xl: 32px;
+    --site-space-2xl: 48px;
+    --site-space-3xl: 64px;
+    --site-space-4xl: 96px;
+
+    --site-gap: var(--site-space-lg);
+
+    /* Border radius */
+    --site-radius-sm: 4px;
+    --site-radius-md: 8px;
+    --site-radius-lg: 16px;
+
+    /* Transitions */
+    --site-transition-fast: 150ms ease;
+    --site-transition-base: 250ms ease;
+
+    /* Layout */
+    --site-container: 1200px;
+    --site-container-pad: var(--site-space-lg);
+
+    /* Header */
+    --site-header-height: 76px;
+    --site-header-bg: var(--site-color-bg);
+    --site-header-text: var(--site-color-text);
+    --site-header-link: var(--site-color-text-muted);
+
+    /* Logo */
+    --site-logo-width: 160px;
+
+    /* Buttons */
+    --site-btn-py: 12px;
+    --site-btn-px: 20px;
+    --site-btn-radius: var(--site-radius-sm);
+    --site-btn-fw: var(--site-fw-medium);
+    --site-btn-transform: none;
+
+    --site-btn-primary-bg: #1c8b42;
+    --site-btn-primary-fg: #ffffff;
+    --site-btn-primary-hover-bg: #146b33;
+    --site-btn-primary-hover-fg: #ffffff;
+
+    /* Forms */
+    --site-form-bg: var(--site-color-bg);
+    --site-form-border: #7c8a80;
+    --site-form-radius: var(--site-radius-sm);
+    --site-form-label-fw: var(--site-fw-semibold);
+
+    /* Accessibility */
+    --site-focus-color: var(--site-color-accent);
+    --site-focus-width: 2px;
+    --site-focus-offset: 2px;
+}
+
+
+/* ========================================
+   Reset
+======================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+
+/* ========================================
+   Base
+======================================== */
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--site-color-bg);
+    color: var(--site-color-text);
+    font-family: var(--site-font-body), sans-serif;;
+    font-size: var(--site-fs-base);
+    font-weight: var(--site-fw-body);
+    line-height: var(--site-lh-base);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* ========================================
+   Typography
+======================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0 0 var(--site-space-md);
+    color: var(--site-color-heading);
+    font-family: var(--site-font-heading), sans-serif;;
+    font-weight: var(--site-fw-heading);
+    line-height: var(--site-lh-heading);
+    text-wrap: balance;
+}
+
+h1 {
+    font-size: var(--site-fs-h1);
+}
+
+h2 {
+    font-size: var(--site-fs-h2);
+}
+
+h3 {
+    font-size: var(--site-fs-h3);
+}
+
+h4 {
+    font-size: var(--site-fs-h4);
+}
+
+h5 {
+    font-size: var(--site-fs-h5);
+}
+
+h6 {
+    font-size: var(--site-fs-h6);
+}
+
+p,
+ul,
+ol,
+blockquote,
+figure {
+    margin: 0 0 var(--site-space-md);
+}
+
+b,
+strong {
+    font-weight: bolder;
+}
+
+small {
+    color: var(--site-color-text-muted);
+}
+
+code,
+kbd,
+samp,
+pre {
+    font-family: var(--site-font-mono), monospace;
+}
+
+pre {
+    overflow-x: auto;
+}
+
+
+/* ========================================
+   Links
+======================================== */
+
+a {
+    color: var(--site-color-link);
+    text-underline-offset: 0.15em;
+    transition: color var(--site-transition-fast);
+
+    &:hover {
+        color: var(--site-color-link-hover);
+    }
+}
+
+
+/* ========================================
+   Media
+======================================== */
+
+img,
+svg,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+img,
+video {
+    display: block;
+}
+
+
+/* ========================================
+   Horizontal Rule
+======================================== */
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--site-color-border);
+    margin: var(--site-space-xl) 0;
+}
+
+
+/* ========================================
+   Form Controls
+======================================== */
+
+input:not(
+    [type="checkbox"],
+    [type="radio"],
+    [type="submit"],
+    [type="button"],
+    [type="reset"],
+    [type="hidden"],
+    [type="image"],
+    [type="range"],
+    [type="color"],
+    [type="file"]
+),
+select,
+textarea {
+    width: 100%;
+    min-width: 0;
+    padding: var(--site-space-sm) var(--site-space-md);
+    border: 1px solid var(--site-form-border);
+    border-radius: var(--site-form-radius);
+    background: var(--site-form-bg);
+    color: var(--site-color-text);
+    transition: border-color var(--site-transition-fast);
+
+    &:focus {
+        border-color: var(--site-focus-color);
+    }
+
+    &:focus-visible {
+        outline-offset: 1px;
+    }
+}
+
+textarea {
+    resize: vertical;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: var(--site-space-xs);
+    color: var(--site-color-heading);
+    font-weight: var(--site-form-label-fw);
+}
+
+::placeholder {
+    color: var(--site-color-text-muted);
+    opacity: 1;
+}
+
+
+/* ========================================
+   Form States
+======================================== */
+
+input[type="checkbox"],
+input[type="radio"],
+input[type="range"] {
+    accent-color: var(--site-color-primary);
+}
+
+button:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+
+/* ========================================
+   Accessibility
+======================================== */
+
+:focus-visible {
+    outline: var(--site-focus-width) solid var(--site-focus-color);
+    outline-offset: var(--site-focus-offset);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        transition-delay: 0ms !important;
+        animation-duration: 0.01ms !important;
+        animation-delay: 0ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+/* Container Design */
+.site-container {
+    width: 100%;
+    max-width: calc(var(--site-container) + 2 * var(--site-container-pad));
+    margin-inline: auto;
+    padding-inline: var(--site-container-pad);
+}
