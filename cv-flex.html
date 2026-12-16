@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>F8 Fullstack Day 06 - CV Flex Page</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+        <link
+                href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+                rel="stylesheet"
+        />
+
+        <!-- Reset css file -->
+        <link rel="stylesheet" href="./css/reset.css" />
+
+        <!-- Style css file -->
+        <link rel="stylesheet" href="./css/style.css" />
+
+        <!-- CV Flex css file -->
+        <link rel="stylesheet" href="./css/cv-flex.css" />
+    </head>
+    <body>
+    <!-- site-wrapper -->
+    <div class="site-wrapper">
+        <!-- site-header -->
+        <header class="site-header">
+            <div class="site-container">
+                <div class="site-header__bar">
+                    <!-- Logo -->
+                    <a href="./index.html" class="site-header__brand logo">
+                        <img src="./img/img-f8-logo.png" alt="Website logo" class="logo__img">
+                    </a><!-- /END Logo -->
+
+                    <nav class="site-header__nav">
+                        <ul class="site-header__nav-list">
+
+                            <li class="site-header__nav-item">
+                                <a href="./" class="site-header__nav-link">
+                                    Trang chủ
+                                </a>
+                            </li>
+
+                            <li class="site-header__nav-item">
+                                <a href="./cv-flex.html" class="site-header__nav-link" aria-current="page">
+                                    CV Flexbox
+                                </a>
+                            </li>
+
+                            <li class="site-header__nav-item">
+                                <a href="./pricing-flex.html" class="site-header__nav-link">
+                                    Pricing Table
+                                </a>
+                            </li>
+
+                            <li class="site-header__nav-item">
+                                <a href="./product-list.html" class="site-header__nav-link">
+                                    Danh sách sản phẩm
+                                </a>
+                            </li>
+
+                            <li class="site-header__nav-item">
+                                <a href="./register-layout.html" class="site-header__nav-link">
+                                    Login – Register
+                                </a>
+                            </li>
+
+                            <li class="site-header__nav-item">
+                                <a href="./froggy.html" class="site-header__nav-link">
+                                    Froggy Pro
+                                </a>
+                            </li>
+
+                        </ul>
+                    </nav>
+
+                    <!-- Header Action -->
+                    <div class="site-header__actions">
+                        <button type="button" class="site-header__menu-toggle" aria-expanded="false" aria-controls="site-header__mobile-menu">
+                            <span class="site-header__menu-toggle-bars" aria-hidden="true"></span>
+                            <span class="site-header__menu-toggle-label">Menu</span>
+                        </button>
+                    </div><!-- /END Header Action -->
+
+                </div>
+            </div>
+        </header><!-- /END site-header -->
+
+        <!-- site-main -->
+        <main class="site-main">
+            <div class="site-container">
+                <div class="site-cv">
+                    <!-- CV Sidebar -->
+                    <div class="site-cv__sidebar">
+                        <!-- Profile -->
+                        <div class="site-cv__profile">
+                            <img
+                                    src="./img/img-avata.png"
+                                    alt="Trac Nguyen"
+                                    class="site-cv__avatar"
+                            />
+
+                            <h1 class="site-cv__name">
+                                Trac Nguyen
+                            </h1>
+
+                            <p class="site-cv__position">Lập trình viên</p>
+                        </div>
+
+                        <!-- site-cv__section -->
+                        <div class="site-cv__section">
+                            <h2 class="site-cv__section-title">Liên hệ</h2>
+
+                            <div class="site-cv__contact">
+                                <p>Dong Nai City, Viet Nam</p>
+
+                                <a href="tel:01231231234">
+                                    0123 123 1234
+                                </a>
+
+                                <a href="mailto:baotracofficial@gmail.com">
+                                    baotracofficial@gmail.com
+                                </a>
+                            </div>
+
+                        </div><!-- /END site-cv__section -->
+
+                        <!-- site-cv__section -->
+                        <div class="site-cv__section">
+                            <h2 class="site-cv__section-title">Ngôn ngữ</h2>
+
+                            <ul class="site-cv__list">
+                                <li>Tiếng Anh</li>
+                                <li>Tiếng Việt</li>
+                            </ul>
+                        </div><!-- /END site-cv__section -->
+
+                        <!-- site-cv__section -->
+                        <div class="site-cv__section">
+                            <h2 class="site-cv__section-title">Sở thích</h2>
+
+                            <ul class="site-cv__list">
+                                <li>Công nghệ</li>
+                                <li>Đọc sách</li>
+                                <li>Các dự án mã nguồn mở</li>
+                            </ul>
+                        </div><!-- /END site-cv__section -->
+
+                    </div>
+
+                    <!-- CV Content -->
+                    <div class="site-cv__content">
+                        <!-- site-cv__section -->
+                        <div class="site-cv__section">
+                            <h2 class="site-cv__section-title">Hồ sơ</h2>
+                            <p>
+                                Một nhà phát triển web đầy nhiệt huyết,
+                                quan tâm đến việc xây dựng các trang web dễ truy cập,
+                                tương thích trên nhiều thiết bị và thân thiện với người dùng.
+                                Luôn sẵn sàng học hỏi các công nghệ mới và nâng cao kỹ năng lập trình.
+                            </p>
+                        </div><!-- /END site-cv__section -->
+
+                        <!-- site-cv__section -->
+                        <div class="site-cv__section">
+                            <h2 class="site-cv__section-title">
+                                Kinh nghiệm làm việc
+                            </h2>
+
+                            <!-- site-cv__item -->
+                            <div class="site-cv__item">
+                                <div class="site-cv__item-header">
+                                    <h3 class="site-cv__item-title">
+                                        Chức danh công việc | Công ty - Địa điểm
+                                    </h3>
+                                    <span class="site-cv__item-date">
+                                        Ngày – Hiện tại
+                                    </span>
+                                </div>
+                                <ul class="site-cv__item-list">
+                                    <li>
+                                        <p>
+                                            Sơ yếu lý lịch của bạn không nên dài quá 1-2 trang.
+                                            Hãy giữ nguyên 1 trang nếu bạn có ít hơn 8 năm kinh nghiệm làm việc chuyên nghiệp.
+                                            Nếu bạn có nhiều hơn, bạn có thể cân nhắc sử dụng 2 trang.
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            Hãy thêm phần kỹ năng – điều này vô cùng quan trọng.
+                                            Bước này sẽ rất có giá trị nếu công ty sử dụng hệ thống theo dõi ứng viên (ATS).
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            Trừ khi công ty hoặc mô tả công việc có quy định khác,
+                                            vui lòng gửi sơ yếu lý lịch của bạn ở định dạng PDF.
+                                            Bạn có thể chuyển đổi tệp này sang PDF trong Google Docs bằng cách vào Tệp,
+                                            chọn Tải xuống, rồi chọn PDF.
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            Viết từ 2 đến 5 gạch đầu dòng cho mỗi vị trí,
+                                            tùy thuộc vào thời gian và mức độ quan trọng của vị trí đó.
+                                            Giữ cho các phần ít liên quan đến công việc bạn đang ứng tuyển ngắn gọn.
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            Vị trí công việc gần đây nhất của bạn nên được liệt kê nhiều gạch đầu dòng nhất,
+                                            miễn là vị trí đó có liên quan đến vị trí bạn đang ứng tuyển.
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            Hãy mô tả vai trò hiện tại của bạn bằng thì hiện tại tiếp diễn
+                                            và mô tả các vai trò trước đây bằng thì quá khứ đơn.
+                                        </p>
+                                    </li>
+                                </ul>
+                            </div><!-- /END site-cv__item -->
+
+                            <!-- site-cv__item -->
+                            <div class="site-cv__item">
+                                <div class="site-cv__item-header">
+                                    <h3 class="site-cv__item-title">
+                                        Chức danh công việc | Công ty - Địa điểm
+                                    </h3>
+                                    <span class="site-cv__item-date">
+                                        Ngày – Hiện tại
+                                    </span>
+                                </div>
+                                <ul class="site-cv__item-list">
+                                    <li>
+                                        <p>
+                                            Sơ yếu lý lịch của bạn không nên dài quá 1-2 trang.
+                                            Hãy giữ nguyên 1 trang nếu bạn có ít hơn 8 năm kinh nghiệm làm việc chuyên nghiệp.
+                                            Nếu bạn có nhiều hơn, bạn có thể cân nhắc sử dụng 2 trang.
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            Hãy thêm phần kỹ năng – điều này vô cùng quan trọng.
+                                            Bước này sẽ rất có giá trị nếu công ty sử dụng hệ thống theo dõi ứng viên (ATS).
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            Trừ khi công ty hoặc mô tả công việc có quy định khác,
+                                            vui lòng gửi sơ yếu lý lịch của bạn ở định dạng PDF.
+                                            Bạn có thể chuyển đổi tệp này sang PDF trong Google Docs bằng cách vào Tệp,
+                                            chọn Tải xuống, rồi chọn PDF.
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            Viết từ 2 đến 5 gạch đầu dòng cho mỗi vị trí,
+                                            tùy thuộc vào thời gian và mức độ quan trọng của vị trí đó.
+                                            Giữ cho các phần ít liên quan đến công việc bạn đang ứng tuyển ngắn gọn.
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            Vị trí công việc gần đây nhất của bạn nên được liệt kê nhiều gạch đầu dòng nhất,
+                                            miễn là vị trí đó có liên quan đến vị trí bạn đang ứng tuyển.
+                                        </p>
+                                    </li>
+                                </ul>
+                            </div><!-- /END site-cv__item -->
+
+                            <!-- site-cv__item -->
+                            <div class="site-cv__item">
+                                <div class="site-cv__item-header">
+                                    <h3 class="site-cv__item-title">
+                                        Chức danh công việc | Công ty - Địa điểm
+                                    </h3>
+                                    <span class="site-cv__item-date">
+                                        Ngày – Hiện tại
+                                    </span>
+                                </div>
+                                <ul class="site-cv__item-list">
+                                    <li>
+                                        <p>
+                                            Sơ yếu lý lịch của bạn không nên dài quá 1-2 trang.
+                                            Hãy giữ nguyên 1 trang nếu bạn có ít hơn 8 năm kinh nghiệm làm việc chuyên nghiệp.
+                                            Nếu bạn có nhiều hơn, bạn có thể cân nhắc sử dụng 2 trang.
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            Hãy thêm phần kỹ năng – điều này vô cùng quan trọng.
+                                            Bước này sẽ rất có giá trị nếu công ty sử dụng hệ thống theo dõi ứng viên (ATS).
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            Trừ khi công ty hoặc mô tả công việc có quy định khác,
+                                            vui lòng gửi sơ yếu lý lịch của bạn ở định dạng PDF.
+                                            Bạn có thể chuyển đổi tệp này sang PDF trong Google Docs bằng cách vào Tệp,
+                                            chọn Tải xuống, rồi chọn PDF.
+                                        </p>
+                                    </li>
+                                </ul>
+                            </div><!-- /END site-cv__item -->
+
+                            <!-- site-cv__item -->
+                            <div class="site-cv__item">
+                                <div class="site-cv__item-header">
+                                    <h3 class="site-cv__item-title">
+                                        Chức danh công việc | Công ty - Địa điểm
+                                    </h3>
+                                    <span class="site-cv__item-date">
+                                        Ngày – Hiện tại
+                                    </span>
+                                </div>
+                                <ul class="site-cv__item-list">
+                                    <li>
+                                        <p>
+                                            Sơ yếu lý lịch của bạn không nên dài quá 1-2 trang.
+                                            Hãy giữ nguyên 1 trang nếu bạn có ít hơn 8 năm kinh nghiệm làm việc chuyên nghiệp.
+                                            Nếu bạn có nhiều hơn, bạn có thể cân nhắc sử dụng 2 trang.
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            Hãy thêm phần kỹ năng – điều này vô cùng quan trọng.
+                                            Bước này sẽ rất có giá trị nếu công ty sử dụng hệ thống theo dõi ứng viên (ATS).
+                                        </p>
+                                    </li>
+                                </ul>
+                            </div><!-- /END site-cv__item -->
+
+                        </div><!-- /END site-cv__section -->
+
+                        <!-- site-cv__section -->
+                        <div class="site-cv__section">
+                            <h2 class="site-cv__section-title">Giáo dục</h2>
+
+                            <div class="site-cv__item">
+                                <div class="site-cv__item-header">
+                                    <h3 class="site-cv__item-title">
+                                        Bằng kỹ sư chuyên ngành
+                                    </h3>
+                                    <span class="site-cv__item-date">yyyy</span>
+                                </div>
+
+                                <p>
+                                    Tên trường cao đẳng hoặc cơ sở giáo dục - Địa điểm
+                                </p>
+                            </div>
+                        </div><!-- /END site-cv__section -->
+
+                        <!-- site-cv__section -->
+                        <div class="site-cv__section">
+                            <h2 class="site-cv__section-title">Skills</h2>
+
+                            <ul class="site-cv__skills">
+                                <li class="site-cv__skill">HTML</li>
+                                <li class="site-cv__skill">CSS</li>
+                                <li class="site-cv__skill">Flexbox</li>
+                                <li class="site-cv__skill">JavaScript</li>
+                                <li class="site-cv__skill">Git</li>
+                                <li class="site-cv__skill">Responsive Design</li>
+                            </ul>
+                        </div><!-- /END site-cv__section -->
+
+                    </div>
+                </div>
+            </div>
+        </main><!-- /END site-main -->
+
+    </div><!-- /END site-wrapper -->
+    </body>
+</html>

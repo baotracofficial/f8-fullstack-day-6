@@ -1,0 +1,220 @@
+/* ========================================
+   CV Layout
+======================================== */
+.site-cv {
+    display: flex;
+    flex-direction: column;
+    margin-block: var(--site-space-lg);
+    border: 1px solid var(--site-color-border);
+    border-radius: var(--site-radius-lg);
+    background: var(--site-color-bg-alt);
+    overflow: hidden;
+}
+
+/* Reset component spacing */
+.site-cv :is(h1, h2, h3, p, ul) {
+    margin: 0;
+}
+
+/* ========================================
+   CV Sidebar
+======================================== */
+
+.site-cv__sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-xl);
+    min-width: 0;
+    padding: var(--site-space-lg);
+    background: var(--site-color-dark);
+    color: var(--site-color-bg);
+}
+
+/* Profile */
+.site-cv__profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--site-space-sm);
+    text-align: center;
+}
+
+.site-cv__avatar {
+    width: 140px;
+    margin-bottom: var(--site-space-sm);
+    border: 3px solid var(--site-color-dark-accent);
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.site-cv__name {
+    color: inherit;
+    font-size: var(--site-fs-h2);
+}
+
+.site-cv__position {
+    color: var(--site-color-dark-accent);
+    font-size: 1.4rem;
+    font-weight: var(--site-fw-medium);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+/* Contact */
+.site-cv__contact {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-sm);
+    font-style: normal;
+    overflow-wrap: anywhere;
+}
+
+.site-cv__contact a {
+    color: inherit;
+
+    &:hover {
+        color: var(--site-color-dark-accent);
+        text-decoration: underline;
+    }
+
+    &:focus-visible {
+        outline-color: var(--site-color-dark-accent);
+    }
+}
+
+/* Sidebar list */
+.site-cv__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-sm);
+    padding: 0;
+    list-style: none;
+}
+
+
+/* ========================================
+   CV Content
+======================================== */
+
+.site-cv__content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: var(--site-space-xl);
+    min-width: 0;
+    padding: var(--site-space-lg);
+}
+
+
+/* ========================================
+   CV Sections
+======================================== */
+
+.site-cv__section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-md);
+}
+
+.site-cv__section-title {
+    padding-bottom: var(--site-space-sm);
+    border-bottom: 2px solid var(--site-color-primary);
+    font-size: var(--site-fs-h4);
+}
+
+.site-cv__sidebar .site-cv__section-title {
+    border-bottom: 1px solid var(--site-color-dark-muted);
+    color: var(--site-color-dark-accent);
+    font-size: var(--site-fs-h5);
+}
+
+
+/* ========================================
+   CV Experience & Education
+======================================== */
+
+.site-cv__item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-sm);
+}
+
+.site-cv__item + .site-cv__item {
+    padding-top: var(--site-space-md);
+    border-top: 1px solid var(--site-color-border);
+}
+
+.site-cv__item-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--site-space-xs) var(--site-space-md);
+}
+
+.site-cv__item-title {
+    font-size: var(--site-fs-h6);
+}
+
+.site-cv__item-date {
+    color: var(--site-color-text-muted);
+    font-size: 1.4rem;
+    white-space: nowrap;
+}
+
+.site-cv__item-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-xs);
+    padding-inline-start: var(--site-space-lg);
+    list-style: disc;
+}
+
+.site-cv__item-list li::marker {
+    color: var(--site-color-primary);
+}
+
+.site-cv__item-list li p {
+    padding-left: 0.625rem;
+}
+
+/* ========================================
+   CV Skills
+======================================== */
+
+.site-cv__skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--site-space-sm);
+    padding: 0;
+    list-style: none;
+}
+
+.site-cv__skill {
+    padding: var(--site-space-xs) var(--site-space-md);
+    border: 1px solid var(--site-color-border);
+    border-radius: var(--site-radius-sm);
+    background: var(--site-color-bg);
+    color: var(--site-color-link);
+    font-size: 1.4rem;
+    font-weight: var(--site-fw-medium);
+}
+
+
+/* ========================================
+   Responsive for Desktop (>= 992px)
+======================================== */
+@media (min-width: 992px) {
+    .site-cv {
+        flex-direction: row;
+        margin-block: var(--site-space-xl);
+    }
+
+    .cv__sidebar {
+        flex: 0 0 30%;
+    }
+
+    .site-cv__content {
+        padding: var(--site-space-xl);
+    }
+}

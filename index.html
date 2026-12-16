@@ -34,7 +34,7 @@
                             <ul class="site-header__nav-list">
 
                                 <li class="site-header__nav-item">
-                                    <a href="" class="site-header__nav-link" aria-current="page">
+                                    <a href="./" class="site-header__nav-link" aria-current="page">
                                         Trang chủ
                                     </a>
                                 </li>
@@ -87,60 +87,11 @@
             <!-- site-main -->
             <main class="site-main">
                 <div class="site-container">
-                    <article class="demo-content" style="margin-top: var(--site-space-md)">
-                        <h1>Hướng dẫn xây dựng giao diện web từ cơ bản đến nâng cao</h1>
-                        <p>
-                            Đây là đoạn văn mở đầu dùng để giới thiệu tổng quan về chủ đề của trang. Khi bạn đang trong giai đoạn dựng khung (wireframe) hoặc mới chỉ viết CSS cơ bản cho phần header và menu điều hướng, việc có một khối nội dung văn bản đủ dài sẽ giúp bạn kiểm tra chính xác cách trình duyệt hiển thị thanh cuộn dọc, độ thoáng của mặt chữ và nhịp điệu thị giác khi người dùng lướt trang từ trên xuống dưới.
-                        </p>
-
-                        <h2>1. Tầm quan trọng của bố cục và khoảng trắng</h2>
-                        <p>
-                            Trong thiết kế giao diện người dùng (UI), khoảng trắng (whitespace) không phải là không gian trống bị lãng phí mà là yếu tố giúp mắt người đọc được nghỉ ngơi. Ngay cả khi bạn chưa chia cột bằng Flexbox hay CSS Grid, việc sắp xếp các tiêu đề và đoạn văn theo một trục dọc duy nhất vẫn mang lại trải nghiệm đọc rất tự nhiên nếu các thẻ được phân cấp rõ ràng.
-                        </p>
-                        <p>
-                            Khi sử dụng các bộ CSS Reset phổ biến, trình duyệt thường xóa sạch khoảng cách lề mặc định (margin và padding) của mọi thẻ HTML. Điều đó khiến các đoạn văn bản dính sát vào nhau thành một khối chữ dày đặc, rất khó phân biệt đâu là tiêu đề và đâu là nội dung chính. Đây chính là lúc bạn cần tinh chỉnh lại các thuộc tính cơ bản như <strong>line-height</strong> và <strong>margin-bottom</strong>.
-                        </p>
-
-                        <h2>2. Nghệ thuật chọn font chữ và kích thước hiển thị</h2>
-                        <p>
-                            Một trang web chứa nhiều nội dung chữ đòi hỏi sự cân nhắc kỹ lưỡng về kiểu chữ (typography). Kích thước chữ tiêu chuẩn cho nội dung chính thường nằm trong khoảng từ 16px đến 18px trên màn hình máy tính, đi kèm với chiều cao dòng khoảng 1.5 đến 1.7 lần kích thước chữ. Tỷ lệ này giúp người đọc không bị nhảy nhầm dòng khi di chuyển mắt từ cuối dòng này sang đầu dòng tiếp theo.
-                        </p>
-                        <p>
-                            Bên cạnh đó, bạn cũng nên kiểm tra cách hiển thị của các thẻ định dạng văn bản nội tuyến (inline) như <strong>chữ in đậm để nhấn mạnh từ khóa quan trọng</strong>, <em>chữ in nghiêng cho các thuật ngữ chuyên ngành</em>, hoặc một <a href="#">đường dẫn liên kết mẫu</a> để đảm bảo màu sắc tương phản tốt với màu nền của trang web.
-                        </p>
-
-                        <h3>2.1. Kiểm tra độ rộng tối đa của dòng chữ</h3>
-                        <p>
-                            Nếu một dòng văn bản kéo dài hết toàn bộ chiều rộng của màn hình máy tính lớn, người đọc sẽ cảm thấy rất mỏi mắt vì phải xoay đầu hoặc liếc mắt quá xa. Trong thực tế, độ dài lý tưởng cho mỗi dòng văn bản chỉ nên rơi vào khoảng 60 đến 80 ký tự. Bạn có thể dễ dàng kiểm soát điều này sau này bằng thuộc tính <code>max-width</code> trên thẻ bao bọc nội dung.
-                        </p>
-
-                        <h2>3. Kiểm tra hành vi cuộn trang và thanh điều hướng</h2>
-                        <p>
-                            Một trong những lý do phổ biến nhất khiến lập trình viên cần nội dung dài là để kiểm tra phần đầu trang (header) hoặc menu điều hướng (navigation). Khi nội dung vượt quá chiều cao của khung nhìn (viewport), thanh cuộn dọc của trình duyệt sẽ xuất hiện và làm thay đổi nhẹ chiều rộng khả dụng của trang web.
-                        </p>
-                        <p>
-                            Nếu bạn đang áp dụng thuộc tính <code>position: sticky</code> hoặc <code>position: fixed</code> cho thanh menu, việc cuộn qua nhiều đoạn văn bản sẽ giúp bạn phát hiện ngay các lỗi thường gặp như: menu bị nội dung bên dưới đè lên do thiếu <code>z-index</code>, nền menu bị trong suốt làm chữ chồng chéo vào nhau, hoặc thanh cuộn bên trong menu bị xung đột với thanh cuộn chính của trang.
-                        </p>
-                        <p>
-                            Hãy thử cuộn chuột thật nhanh từ đầu trang xuống cuối trang, sau đó cuộn ngược trở lại. Quan sát xem hiệu ứng chuyển động có mượt mà hay không, khoảng cách từ mép trên trình duyệt đến tiêu đề đầu tiên có bị che khuất bởi thanh điều hướng cố định hay không.
-                        </p>
-
-                        <h2>4. Tối ưu trải nghiệm đọc trên nhiều kích thước màn hình</h2>
-                        <p>
-                            Sau khi giao diện hiển thị ổn định trên màn hình máy tính, bước tiếp theo luôn là thu nhỏ cửa sổ trình duyệt để kiểm tra khả năng thích ứng trên máy tính bảng và điện thoại di động. Với cấu trúc văn bản thuần túy như thế này, trình duyệt sẽ tự động bẻ dòng sao cho vừa vặn với chiều ngang màn hình mà không gây ra lỗi tràn khung ngang (horizontal overflow).
-                        </p>
-                        <p>
-                            Tuy nhiên, bạn vẫn nên chú ý đến khoảng cách lề hai bên (padding trái và phải) của khung chứa nội dung. Trên màn hình điện thoại, nếu không có khoảng đệm tối thiểu từ 16px đến 20px ở hai cạnh, các ký tự đầu và cuối dòng sẽ chạm sát vào viền màn hình, tạo cảm giác chật chội và thiếu chuyên nghiệp.
-                        </p>
-
-                        <h2>5. Kết luận và các bước hoàn thiện tiếp theo</h2>
-                        <p>
-                            Việc tách bạch giai đoạn dựng nội dung văn bản khỏi giai đoạn chia bố cục phức tạp giúp bạn tập trung xử lý dứt điểm từng phần của giao diện. Khi phần chữ nghĩa đã rõ ràng, dễ đọc và thanh cuộn hoạt động trơn tru, bạn có thể yên tâm chuyển sang xây dựng các thành phần nâng cao hơn như lưới sản phẩm, thẻ bài viết hay biểu mẫu liên hệ.
-                        </p>
-                        <p>
-                            Đây là đoạn văn bản cuối cùng của trang mẫu. Nếu bạn thấy nội dung dưới đây nằm sát mép dưới của cửa sổ trình duyệt khi cuộn hết cỡ, hãy cân nhắc thêm một khoảng đệm dưới (padding-bottom) cho thẻ bao ngoài hoặc bổ sung thêm phần chân trang (footer) để tạo điểm kết thúc trọn vẹn cho bố cục.
-                        </p>
-                    </article>
+                    <div class="demo-content" style="margin-top: var(--site-space-md)">
+                       <h1 style="text-align: center;padding: var(--site-space-4xl);">
+                           F8 Fullstack<br /> Bài tập buổi 6 - Trang chủ
+                       </h1>
+                    </div>
                 </div>
             </main><!-- /END site-main -->
 
