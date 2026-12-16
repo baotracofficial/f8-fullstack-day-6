@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" class="site-menu-open">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -21,38 +21,73 @@
     <body>
         <!-- site-wrapper -->
         <div class="site-wrapper">
-
             <!-- site-header -->
-            <header class="site-header">
-                <!-- header-topbar -->
-                <div class="site-header__top header-topbar">
-                    <div class="site-container">
-                        <div class="header-topbar__contact"></div>
-                        <div class="header-topbar__utils"></div>
-                    </div>
-                </div> <!-- /END header-topbar -->
+            <header class="site-header site-header--menu-open">
+                <div class="site-container">
+                    <div class="site-header__bar">
+                        <!-- Logo -->
+                        <a href="./index.html" class="site-header__brand logo">
+                            <img src="./img/img-f8-logo.png" alt="Website logo" class="logo__img">
+                        </a><!-- /END Logo -->
 
-                <!-- header-main -->
-                <div class="site-header__main header-main">
-                    <div class="site-container">
-                        <div class="header-main__logo"></div>
-                        <form class="header-main__search"></form>
-                        <div class="header-main__actions"></div>
-                    </div>
-                </div><!-- /END header-main -->
+                        <nav class="site-header__nav">
+                            <ul class="site-header__nav-list">
 
-                <!-- header-nav -->
-                <nav class="site-header__nav header-nav" aria-label="Main Navigation">
-                    <div class="site-container">
-                        <ul class="header-nav__menu"></ul>
+                                <li class="site-header__nav-item">
+                                    <a href="" class="site-header__nav-link" aria-current="page">
+                                        Trang chủ
+                                    </a>
+                                </li>
+
+                                <li class="site-header__nav-item">
+                                    <a href="./cv-flex.html" class="site-header__nav-link">
+                                        CV Flexbox
+                                    </a>
+                                </li>
+
+                                <li class="site-header__nav-item">
+                                    <a href="./pricing-flex.html" class="site-header__nav-link">
+                                        Pricing Table
+                                    </a>
+                                </li>
+
+                                <li class="site-header__nav-item">
+                                    <a href="./product-list.html" class="site-header__nav-link">
+                                        Danh sách sản phẩm
+                                    </a>
+                                </li>
+
+                                <li class="site-header__nav-item">
+                                    <a href="./register-layout.html" class="site-header__nav-link">
+                                        Login – Register
+                                    </a>
+                                </li>
+
+                                <li class="site-header__nav-item">
+                                    <a href="./froggy.html" class="site-header__nav-link">
+                                        Froggy Pro
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </nav>
+
+                        <!-- Header Action -->
+                        <div class="site-header__actions">
+                            <button type="button" class="site-header__menu-toggle" aria-expanded="false" aria-controls="site-header__mobile-menu">
+                                <span class="site-header__menu-toggle-bars" aria-hidden="true"></span>
+                                <span class="site-header__menu-toggle-label">Menu</span>
+                            </button>
+                        </div><!-- /END Header Action -->
+
                     </div>
-                </nav><!-- /END header-nav -->
+                </div>
             </header><!-- /END site-header -->
 
             <!-- site-main -->
             <main class="site-main">
                 <div class="site-container">
-                    <article class="demo-content">
+                    <article class="demo-content" style="margin-top: var(--site-space-md)">
                         <h1>Hướng dẫn xây dựng giao diện web từ cơ bản đến nâng cao</h1>
                         <p>
                             Đây là đoạn văn mở đầu dùng để giới thiệu tổng quan về chủ đề của trang. Khi bạn đang trong giai đoạn dựng khung (wireframe) hoặc mới chỉ viết CSS cơ bản cho phần header và menu điều hướng, việc có một khối nội dung văn bản đủ dài sẽ giúp bạn kiểm tra chính xác cách trình duyệt hiển thị thanh cuộn dọc, độ thoáng của mặt chữ và nhịp điệu thị giác khi người dùng lướt trang từ trên xuống dưới.
@@ -115,6 +150,5 @@
             </footer><!-- /END site-footer -->
 
         </div><!-- /END site-wrapper -->
-        <script src="./js/main.js" defer></script>
     </body>
 </html>

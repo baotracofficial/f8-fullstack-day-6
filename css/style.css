@@ -103,7 +103,7 @@
 
     /* Header */
     --site-header-height: 76px;
-    --site-header-bg: var(--site-color-bg);
+    --site-header-bg: var(--site-color-bg-alt);
     --site-header-text: var(--site-color-text);
     --site-header-link: var(--site-color-text-muted);
 
@@ -255,6 +255,7 @@ pre {
 
 a {
     color: var(--site-color-link);
+    text-decoration: none;
     text-underline-offset: 0.15em;
     transition: color var(--site-transition-fast);
 
@@ -393,3 +394,237 @@ textarea:disabled {
     margin-inline: auto;
     padding-inline: var(--site-container-pad);
 }
+
+
+/* ========================================
+   Header Navigation
+======================================== */
+
+
+.site-menu-open {
+    overflow: hidden;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background-color: var(--site-header-bg);
+    color: var(--site-header-text);
+    border-bottom: 1px solid var(--site-color-border);
+    transition: box-shadow var(--site-transition-base);
+    box-shadow: 0 8px 24px rgba(10, 18, 14, 0.08);
+}
+
+/* Elevated top bar background and shadow when mobile menu is open */
+.site-header--menu-open::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--site-header-height);
+    background-color: var(--site-header-bg);
+    box-shadow: 0 8px 24px rgba(10, 18, 14, 0.08);
+    z-index: 25;
+}
+
+.site-header__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: var(--site-header-height);
+    gap: var(--site-space-md) var(--site-space-xl);
+}
+
+/* Brand Logo (kept above the mobile menu overlay) */
+.logo {
+    position: relative;
+    z-index: 30;
+    display: inline-flex;
+    align-items: center;
+    width: var(--site-logo-width);
+    flex-shrink: 0;
+}
+
+.logo__img {
+    display: block;
+    width: 100%;
+    max-height: calc(var(--site-header-height) - var(--site-space-md));
+    object-fit: contain;
+    object-position: left center;
+}
+
+/* Header Actions & Mobile Menu Toggle */
+.site-header__actions {
+    position: relative;
+    z-index: 30;
+    display: flex;
+    align-items: center;
+    gap: var(--site-space-md);
+    margin-left: auto;
+}
+
+.site-header__menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-right: calc(-1 * var(--site-space-sm));
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+.site-header__menu-toggle:focus-visible {
+    outline: var(--site-focus-width) solid var(--site-focus-color);
+    outline-offset: var(--site-focus-offset);
+}
+
+/* Hamburger Icon Bars */
+.site-header__menu-toggle-bars {
+    position: relative;
+    width: 24px;
+    height: 2px;
+}
+
+.site-header__menu-toggle-bars::before,
+.site-header__menu-toggle-bars::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+    transition: transform var(--site-transition-base);
+}
+
+.site-header__menu-toggle-bars::before {
+    transform: translateY(-5px);
+}
+
+.site-header__menu-toggle-bars::after {
+    transform: translateY(5px);
+}
+
+/* Morph bars into a close (X) icon when open */
+.site-header--menu-open .site-header__menu-toggle-bars::before {
+    transform: translateY(0) rotate(45deg);
+}
+
+.site-header--menu-open .site-header__menu-toggle-bars::after {
+    transform: translateY(0) rotate(-45deg);
+}
+
+/* Visually hidden label for screen readers */
+.site-header__menu-toggle-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* Full-screen Mobile Navigation Drawer */
+.site-header__nav {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100dvh;
+    z-index: 20;
+    padding: calc(var(--site-header-height) + var(--site-space-md)) var(--site-container-pad) var(--site-space-2xl);
+    overflow-y: auto;
+    background-color: var(--site-header-bg);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition:
+            opacity var(--site-transition-base),
+            transform var(--site-transition-base),
+            visibility var(--site-transition-base);
+}
+
+.site-header--menu-open .site-header__nav {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.site-header__nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.site-header__nav-link {
+    display: inline-block;
+    padding-block: var(--site-space-sm);
+    font-family: var(--site-font-heading), sans-serif;
+    font-size: 2.2rem;
+    font-weight: var(--site-fw-semibold);
+    color: var(--site-color-heading);
+    transition: color var(--site-transition-fast);
+}
+
+.site-header__nav-link:hover,
+.site-header__nav-link[aria-current="page"] {
+    color: var(--site-color-primary);
+}
+
+/* ========================================
+   Responsive for Desktop (>= 992px)
+======================================== */
+@media (min-width: 992px) {
+    .site-header--menu-open::before,
+    .site-header__actions {
+        display: none;
+    }
+
+    /* Reset mobile fixed drawer into inline desktop navigation */
+    .site-header__nav {
+        position: static;
+        inset: auto;
+        width: auto;
+        height: auto;
+        padding: 0;
+        overflow: visible;
+        background: transparent;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        display: flex;
+        justify-content: flex-end;
+        flex: 1;
+    }
+
+    .site-header__nav-list {
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: var(--site-space-xs) var(--site-space-lg);
+    }
+
+    .site-header__nav-link {
+        font-family: var(--site-font-body), sans-serif;
+        font-size: var(--site-fs-base);
+        font-weight: var(--site-fw-bold);
+        color: var(--site-header-link);
+    }
+
+    .site-header__nav-link:hover {
+        color: var(--site-color-link-hover);
+    }
+
+    .site-header__nav-link[aria-current="page"] {
+        color: var(--site-color-link);
+        font-weight: var(--site-fw-bold);
+    }
+}
+

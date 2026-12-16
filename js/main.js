@@ -1,1 +1,0 @@
-console.log('f8-fullstack-day-6');
