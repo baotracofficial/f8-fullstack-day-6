@@ -30,7 +30,7 @@
                             <img src="./img/img-f8-logo.png" alt="Website logo" class="logo__img">
                         </a><!-- /END Logo -->
 
-                        <nav class="site-header__nav">
+                        <nav id="site-navigation" class="site-header__nav">
                             <ul class="site-header__nav-list">
 
                                 <li class="site-header__nav-item">
@@ -74,7 +74,12 @@
 
                         <!-- Header Action -->
                         <div class="site-header__actions">
-                            <button type="button" class="site-header__menu-toggle" aria-expanded="false" aria-controls="site-header__mobile-menu">
+                            <button
+                                    type="button"
+                                    class="site-header__menu-toggle"
+                                    aria-expanded="true"
+                                    aria-controls="site-navigation"
+                            >
                                 <span class="site-header__menu-toggle-bars" aria-hidden="true"></span>
                                 <span class="site-header__menu-toggle-label">Menu</span>
                             </button>
