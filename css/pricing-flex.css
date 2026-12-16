@@ -1,0 +1,269 @@
+/* ========================================
+   Pricing Section
+======================================== */
+
+.site-pricing {
+    padding-block: var(--site-space-xl);
+}
+
+/* ========================================
+   Pricing Header
+======================================== */
+.site-pricing__header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--site-space-md);
+    margin-bottom: var(--site-space-2xl);
+    text-align: center;
+
+    > * {
+        margin: 0;
+    }
+}
+
+.site-pricing__eyebrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--site-space-sm);
+    color: var(--site-color-accent);
+
+    font-size: 1.4rem;
+    font-weight: var(--site-fw-bold);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+
+    &::before {
+        content: "";
+        width: 2.8rem;
+        height: 2px;
+        background: currentColor;
+    }
+}
+
+.site-pricing__title {
+    font-size: var(--site-fs-h2);
+
+    span {
+        color: var(--site-color-accent);
+    }
+}
+
+.site-pricing__description {
+    max-width: 80rem;
+    color: var(--site-color-text-muted);
+    font-size: var(--site-fs-h5);
+}
+
+/* ========================================
+   Pricing Layout
+======================================== */
+.site-pricing__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-gap);
+}
+
+/* ========================================
+   Pricing Card
+======================================== */
+.site-pricing-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-md);
+    min-width: 0;
+    padding: var(--site-space-xl) var(--site-space-lg);
+    border: 1px solid var(--site-color-border);
+    border-radius: var(--site-radius-lg);
+    transition:
+            border-color var(--site-transition-base),
+            box-shadow var(--site-transition-base);
+
+    &:hover {
+        border-color: var(--site-color-primary);
+        box-shadow: 0 12px 32px -16px
+        color-mix(
+                in srgb,
+                var(--site-color-primary) 25%,
+                transparent
+        );
+    }
+
+    :is(h2, p, ul) {
+        margin: 0;
+    }
+}
+
+/* ========================================
+   Card Header
+======================================== */
+.site-pricing-card__header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-sm);
+    padding-bottom: var(--site-space-sm);
+    border-bottom: 1px solid var(--site-color-border);
+}
+
+.site-pricing-card__name {
+    font-size: var(--site-fs-h4);
+}
+
+.site-pricing-card__price {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--site-space-xs);
+    color: var(--site-color-accent);
+    font-size: var(--site-fs-h2);
+    font-weight: var(--site-fw-bold);
+    line-height: var(--site-lh-heading);
+}
+
+.site-pricing-card__period {
+    color: var(--site-color-text-muted);
+    font-size: var(--site-fs-base);
+    font-weight: var(--site-fw-regular);
+}
+
+/* ========================================
+   Card Content
+======================================== */
+
+.site-pricing-card__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-md);
+}
+
+.site-pricing-card__features {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-sm);
+    padding: 0;
+    list-style: none;
+
+    li {
+        display: flex;
+        align-items: baseline;
+        gap: var(--site-space-sm);
+
+        &::before {
+            content: "\2713" / "";
+            flex-shrink: 0;
+            color: var(--site-color-accent);
+            font-weight: var(--site-fw-bold);
+        }
+    }
+}
+
+/* ========================================
+   Card Footer
+======================================== */
+
+.site-pricing-card__footer {
+    display: flex;
+    justify-content: center;
+    margin-top: auto;
+    padding-top: var(--site-space-md);
+}
+
+.site-pricing-card__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--site-space-md);
+    width: 100%;
+    padding: var(--site-btn-py) var(--site-btn-px);
+    border: 1px solid var(--site-color-accent);
+    border-radius: var(--site-btn-radius);
+    background: transparent;
+    color: var(--site-color-accent);
+    font-weight: var(--site-btn-fw);
+    text-transform: var(--site-btn-transform);
+    cursor: pointer;
+    transition:
+            background-color var(--site-transition-fast),
+            border-color var(--site-transition-fast),
+            color var(--site-transition-fast);
+
+    &:hover {
+        border-color: var(--site-btn-primary-hover-bg);
+        background: var(--site-btn-primary-hover-bg);
+        color: var(--site-btn-primary-hover-fg);
+    }
+
+    span {
+        font-size: 2rem;
+        line-height: 1;
+        transition: transform var(--site-transition-fast);
+    }
+
+    &:hover span {
+        transform: translateX(4px);
+    }
+}
+
+/* ========================================
+   Highlight Middle Pricing Card
+======================================== */
+.site-pricing-card:nth-child(2) {
+    border-color: var(--site-color-primary);
+    box-shadow: 0 16px 40px -20px
+    color-mix(
+            in srgb,
+            var(--site-color-primary) 30%,
+            transparent
+    );
+
+    .site-pricing-card__button {
+        border-color: var(--site-btn-primary-bg);
+        background: var(--site-btn-primary-bg);
+        color: var(--site-btn-primary-fg);
+
+        &:hover {
+            border-color: var(--site-btn-primary-hover-bg);
+            background: var(--site-btn-primary-hover-bg);
+            color: var(--site-btn-primary-hover-fg);
+        }
+    }
+}
+
+/* ========================================
+   Pricing Footer
+======================================== */
+
+.site-pricing__footer {
+    display: flex;
+    justify-content: center;
+    margin-top: var(--site-space-xl);
+    text-align: center;
+}
+
+.site-pricing__note {
+    max-width: 80rem;
+    margin: 0;
+    color: var(--site-color-text-muted);
+}
+
+/* ========================================
+   Responsive for Desktop (>= 992px)
+======================================== */
+@media (min-width: 992px) {
+    .site-pricing {
+        padding-block: var(--site-space-3xl);
+    }
+
+    .site-pricing__list {
+        flex-direction: row;
+    }
+
+    .site-pricing-card {
+        flex: 1;
+    }
+
+    .site-pricing-card__description {
+        min-height: calc(2em * var(--site-lh-base));
+    }
+}
