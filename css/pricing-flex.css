@@ -1,7 +1,6 @@
 /* ========================================
    Pricing Section
 ======================================== */
-
 .site-pricing {
     padding-block: var(--site-space-xl);
 }
@@ -101,6 +100,8 @@
 .site-pricing-card__header {
     display: flex;
     flex-direction: column;
+    align-items: center;
+    text-align: center;
     gap: var(--site-space-sm);
     padding-bottom: var(--site-space-sm);
     border-bottom: 1px solid var(--site-color-border);
@@ -114,6 +115,7 @@
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
+    justify-content: center;
     gap: var(--site-space-xs);
     color: var(--site-color-accent);
     font-size: var(--site-fs-h2);
@@ -130,10 +132,10 @@
 /* ========================================
    Card Content
 ======================================== */
-
 .site-pricing-card__content {
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: var(--site-space-md);
 }
 
@@ -161,7 +163,6 @@
 /* ========================================
    Card Footer
 ======================================== */
-
 .site-pricing-card__footer {
     display: flex;
     justify-content: center;
@@ -233,7 +234,6 @@
 /* ========================================
    Pricing Footer
 ======================================== */
-
 .site-pricing__footer {
     display: flex;
     justify-content: center;
