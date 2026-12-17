@@ -52,6 +52,7 @@
     /* Link colors */
     --site-color-link: #146b33;
     --site-color-link-hover: #1c8b42;
+    --site-color-link-active: #0e4d24;
 
     /* Surface colors */
     --site-color-bg: #f4f6f3;
@@ -261,6 +262,10 @@ a {
 
     &:hover {
         color: var(--site-color-link-hover);
+    }
+
+    &:active {
+        color: var(--site-color-link-active);
     }
 }
 
@@ -628,6 +633,11 @@ textarea:disabled {
     color: var(--site-color-primary);
 }
 
+.site-header__nav-link:active {
+    color: var(--site-color-link-active);
+}
+
+
 /* ========================================
    Responsive for Desktop (>= 992px)
 ======================================== */
@@ -676,5 +686,10 @@ textarea:disabled {
         color: var(--site-color-link);
         font-weight: var(--site-fw-bold);
     }
+
+    .site-header__nav-link:active {
+        color: var(--site-color-link-active);
+    }
+
 }
 
