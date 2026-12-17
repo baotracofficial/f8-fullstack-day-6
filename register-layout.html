@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>F8 Fullstack Day 06 - Register Layout Page</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+        <link
+                href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+                rel="stylesheet"
+        />
+
+        <!-- Reset css file -->
+        <link rel="stylesheet" href="./css/reset.css" />
+
+        <!-- Style css file -->
+        <link rel="stylesheet" href="./css/style.css" />
+
+        <!-- CV Flex css file -->
+        <link rel="stylesheet" href="./css/register-layout.css" />
+    </head>
+    <body>
+    <!-- site-wrapper -->
+    <div class="site-wrapper">
+        <!-- site-header -->
+        <header class="site-header">
+            <div class="site-container">
+                <div class="site-header__bar">
+                    <!-- Logo -->
+                    <a href="./index.html" class="site-header__brand logo">
+                        <img src="./img/img-f8-logo.png" alt="Website logo" class="logo__img">
+                    </a><!-- /END Logo -->
+
+                    <nav id="site-navigation" class="site-header__nav">
+                        <ul class="site-header__nav-list">
+
+                            <li class="site-header__nav-item">
+                                <a href="./" class="site-header__nav-link">
+                                    Trang chủ
+                                </a>
+                            </li>
+
+                            <li class="site-header__nav-item">
+                                <a href="./cv-flex.html" class="site-header__nav-link">
+                                    CV Flexbox
+                                </a>
+                            </li>
+
+                            <li class="site-header__nav-item">
+                                <a href="./pricing-flex.html" class="site-header__nav-link">
+                                    Pricing Table
+                                </a>
+                            </li>
+
+                            <li class="site-header__nav-item">
+                                <a href="./product-list.html" class="site-header__nav-link">
+                                    Danh sách sản phẩm
+                                </a>
+                            </li>
+
+                            <li class="site-header__nav-item">
+                                <a href="./register-layout.html" class="site-header__nav-link" aria-current="page">
+                                    Login – Register
+                                </a>
+                            </li>
+
+                            <li class="site-header__nav-item">
+                                <a href="./froggy.html" class="site-header__nav-link">
+                                    Froggy Pro
+                                </a>
+                            </li>
+
+                        </ul>
+                    </nav>
+
+                    <!-- Header Action -->
+                    <div class="site-header__actions">
+                        <button
+                                type="button"
+                                class="site-header__menu-toggle"
+                                aria-expanded="false"
+                                aria-controls="site-navigation"
+                        >
+                            <span class="site-header__menu-toggle-bars" aria-hidden="true"></span>
+                            <span class="site-header__menu-toggle-label">Menu</span>
+                        </button>
+                    </div><!-- /END Header Action -->
+
+                </div>
+            </div>
+        </header><!-- /END site-header -->
+
+        <!-- site-main -->
+        <main class="site-main">
+            <div class="site-container">
+
+                <!-- site-auth -->
+                <div class="site-auth" aria-labelledby="register-title">
+
+                    <!-- site-auth__intro -->
+                    <div class="site-auth__intro">
+                        <a href="./index.html" class="site-auth__brand">
+                            Mộc Trà.
+                        </a>
+
+                        <div class="site-auth__intro-content">
+                            <p class="site-auth__eyebrow">
+                                Welcome to Mộc Trà
+                            </p>
+
+                            <h2 class="site-auth__intro-title">
+                                Một chút bình yên,<br />
+                                mỗi ngày.
+                            </h2>
+
+                            <p class="site-auth__intro-description">
+                                Khám phá hương vị từ thiên nhiên.
+                            </p>
+                        </div>
+
+                        <div class="site-auth__media">
+                            <img
+                                    src="./img/auth/img-tea-cup.svg"
+                                    alt=""
+                                    class="site-auth__image"
+                            />
+                        </div>
+
+                        <p class="site-auth__copyright">
+                            &copy; 2026 Mộc Trà. All rights reserved.
+                        </p>
+                    </div><!-- /END site-auth__intro -->
+
+                    <!-- site-auth__panel -->
+                    <div class="site-auth__panel">
+                        <div class="site-auth__navigation">
+                            <a href="./index.html">&larr; Trang chủ</a>
+                        </div>
+
+                        <div class="site-auth__content">
+                            <div class="site-auth__header">
+                                <h1 id="register-title" class="site-auth__title">
+                                    Tạo tài khoản
+                                </h1>
+                                <p class="site-auth__description">
+                                    Bắt đầu hành trình cùng Mộc Trà.
+                                </p>
+                            </div>
+
+                            <!-- site-form -->
+                            <form class="site-form" method="post">
+                                <!-- site-form-group -->
+                                <div class="site-form-group">
+                                    <label
+                                            for="full-name"
+                                            class="site-form-group__label"
+                                    >
+                                        Họ và tên
+                                    </label>
+
+                                    <input
+                                            class="site-form-group__control"
+                                            type="text"
+                                            id="full-name"
+                                            name="full_name"
+                                            placeholder="Nguyễn Văn A"
+                                            autocomplete="name"
+                                            spellcheck="false"
+                                            minlength="2"
+                                            maxlength="100"
+                                            required
+                                    />
+                                </div>
+
+                                <!-- Email -->
+                                <div class="site-form-group">
+                                    <label
+                                            for="email"
+                                            class="site-form-group__label"
+                                    >
+                                        Email
+                                    </label>
+
+                                    <input
+                                            class="site-form-group__control"
+                                            type="email"
+                                            id="email"
+                                            name="email"
+                                            placeholder="example@email.com"
+                                            autocomplete="email"
+                                            spellcheck="false"
+                                            autocapitalize="none"
+                                            maxlength="254"
+                                            required
+                                    />
+                                </div>
+
+                                <!-- Password -->
+                                <div class="site-form-group">
+                                    <label
+                                            for="password"
+                                            class="site-form-group__label"
+                                    >
+                                        Mật khẩu
+                                    </label>
+
+                                    <input
+                                            class="site-form-group__control"
+                                            type="password"
+                                            id="password"
+                                            name="password"
+                                            placeholder="Nhập mật khẩu"
+                                            autocomplete="new-password"
+                                            aria-describedby="password-hint"
+                                            minlength="8"
+                                            required
+                                    />
+
+                                    <p
+                                            id="password-hint"
+                                            class="site-form-group__hint"
+                                    >
+                                        Mật khẩu phải có ít nhất 8 ký tự.
+                                    </p>
+                                </div>
+
+                                <!-- Password Confirmation -->
+                                <div class="site-form-group">
+                                    <label
+                                            for="password-confirmation"
+                                            class="site-form-group__label"
+                                    >
+                                        Xác nhận mật khẩu
+                                    </label>
+
+                                    <input
+                                            class="site-form-group__control"
+                                            type="password"
+                                            id="password-confirmation"
+                                            name="password_confirmation"
+                                            placeholder="Nhập lại mật khẩu"
+                                            autocomplete="new-password"
+                                            minlength="8"
+                                            required
+                                    />
+                                </div>
+
+                                <!-- Terms and Conditions -->
+                                <label class="site-form-check site-auth__terms">
+                                    <input
+                                            type="checkbox"
+                                            id="terms"
+                                            name="terms"
+                                            value="1"
+                                            required
+                                    />
+
+                                    <span>
+                                        Tôi đồng ý với điều khoản sử dụng.
+                                    </span>
+                                </label>
+
+                                <!-- Submit Button -->
+                                <button
+                                        type="submit"
+                                        class="site-btn site-btn--primary site-btn--block site-auth__submit"
+                                >
+                                    Đăng ký tài khoản
+                                </button>
+
+                            </form> <!-- /END site-form -->
+
+                            <p class="site-auth__footer">
+                                Đã có tài khoản?
+                                <a href="./login-layout.html">Đăng nhập</a>
+                            </p>
+                        </div>
+                    </div><!-- site-auth__panel -->
+
+
+                </div><!-- /END site-auth -->
+
+            </div>
+        </main><!-- /END site-main -->
+
+    </div><!-- /END site-wrapper -->
+    </body>
+</html>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+
+    <!-- Shadow -->
+    <ellipse cx="200" cy="264" rx="145" ry="25" fill="#08291c" opacity=".65"></ellipse>
+
+    <!-- Saucer -->
+    <ellipse cx="200" cy="240" rx="138" ry="32" fill="#dfe5d3"></ellipse>
+
+    <!-- Cup handle -->
+    <path d="M285 103 C390 74 390 218 281 204" fill="none" stroke="#dfe5d3" stroke-width="20"></path>
+
+    <!-- Cup body -->
+    <path d="M95 83 L305 83 L286 209 Q200 281 114 209 Z" fill="#efefe3"></path>
+
+    <!-- Cup rim -->
+    <ellipse cx="200" cy="83" rx="105" ry="33" fill="#dfe5d3"></ellipse>
+
+    <!-- Tea -->
+    <ellipse cx="200" cy="84" rx="92" ry="24" fill="#94ad55"></ellipse>
+
+    <!-- Tea leaf -->
+    <path d="M191 87 Q160 35 228 48 Q242 89 191 87 Z" fill="#315e36"></path>
+
+    <path d="M191 87 L224 54" stroke="#b9d194" stroke-width="2" fill="none"></path>
+</svg>

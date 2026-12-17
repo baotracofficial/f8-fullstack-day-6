@@ -1,0 +1,236 @@
+/* ========================================
+   Authentication Module
+======================================== */
+.site-auth {
+    --site-auth-intro-bg: #103c29;
+    --site-auth-intro-decoration: #194b35;
+    --site-auth-intro-text: #c4d9c9;
+    --site-auth-intro-heading: #ffffff;
+    --site-auth-content-width: 420px;
+
+    display: flex;
+    flex-direction: column;
+    margin-block: var(--site-space-xl);
+    overflow: hidden;
+    border: 1px solid var(--site-color-border);
+    border-radius: var(--site-radius-lg);
+    background: var(--site-color-bg-alt);
+}
+
+
+/* ========================================
+   Introduction
+======================================== */
+.site-auth__intro {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-xl);
+    overflow: hidden;
+    padding: var(--site-space-lg);
+    background: var(--site-auth-intro-bg);
+    color: var(--site-auth-intro-text);
+
+    &::before,
+    &::after {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        width: 85%;
+        aspect-ratio: 1;
+        border-radius: 50%;
+        background: var(--site-auth-intro-decoration);
+        pointer-events: none;
+    }
+
+    &::before {
+        top: 0;
+        right: 0;
+        transform: translate(40%, -50%);
+    }
+
+    &::after {
+        bottom: 0;
+        left: 0;
+        transform: translate(-45%, 50%);
+    }
+}
+
+
+/* Brand */
+.site-auth__brand {
+    align-self: flex-start;
+    color: var(--site-auth-intro-heading);
+    font-size: 3.2rem;
+    font-weight: var(--site-fw-bold);
+    line-height: var(--site-lh-heading);
+
+    &:hover {
+        color: var(--site-color-secondary);
+    }
+
+    &:active {
+        color: var(--site-auth-intro-text);
+    }
+}
+
+
+/* Introduction Content */
+.site-auth__intro-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-md);
+
+    > * {
+        margin: 0;
+    }
+}
+
+.site-auth__eyebrow {
+    font-size: 1.4rem;
+    font-weight: var(--site-fw-semibold);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.site-auth__intro-title {
+    color: var(--site-auth-intro-heading);
+    font-size: var(--site-fs-h1);
+}
+
+.site-auth__intro-description {
+    font-size: var(--site-fs-h5);
+}
+
+
+/* Illustration */
+.site-auth__media {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.site-auth__image {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+}
+
+
+/* Copyright */
+.site-auth__copyright {
+    margin: auto 0 0;
+    font-size: 1.4rem;
+}
+
+
+/* ========================================
+   Authentication Panel
+======================================== */
+.site-auth__panel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--site-space-3xl) var(--site-space-lg);
+}
+
+.site-auth__navigation {
+    position: absolute;
+    top: var(--site-space-lg);
+    right: var(--site-space-lg);
+    font-size: 1.4rem;
+    font-weight: var(--site-fw-medium);
+}
+
+.site-auth__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-lg);
+    width: 100%;
+    max-width: var(--site-auth-content-width);
+}
+
+
+/* Authentication Header */
+.site-auth__header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-sm);
+
+    > * {
+        margin: 0;
+    }
+}
+
+.site-auth__title {
+    font-size: var(--site-fs-h2);
+}
+
+.site-auth__description {
+    color: var(--site-color-text-muted);
+}
+
+
+/* ========================================
+   Authentication Form
+======================================== */
+/* Terms and Conditions */
+.site-auth__terms {
+    margin-top: var(--site-space-sm);
+    font-size: 1.4rem;
+}
+
+
+/* Submit Button */
+.site-auth__submit {
+    font-weight: var(--site-fw-bold);
+}
+
+
+/* Authentication Footer */
+.site-auth__footer {
+    margin: 0;
+    color: var(--site-color-text-muted);
+    text-align: center;
+
+    a {
+        font-weight: var(--site-fw-bold);
+    }
+}
+
+
+/* ========================================
+   Responsive for Desktop (>= 992px)
+======================================== */
+@media (min-width: 992px) {
+    .site-auth {
+        flex-direction: row;
+        min-height: 680px;
+        margin-block: var(--site-space-2xl);
+    }
+
+    .site-auth__intro,
+    .site-auth__panel {
+        flex: 0 0 50%;
+        min-width: 0;
+    }
+
+    .site-auth__intro {
+        padding: var(--site-space-2xl);
+    }
+
+    .site-auth__panel {
+        padding: var(--site-space-4xl) var(--site-space-2xl);
+    }
+
+    .site-auth__navigation {
+        top: var(--site-space-xl);
+        right: var(--site-space-xl);
+    }
+
+    .site-auth__intro-content {
+        margin-top: auto;
+    }
+}
