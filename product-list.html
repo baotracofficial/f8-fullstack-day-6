@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>F8 Fullstack Day 06 - CV Flex Page</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+        <link
+                href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+                rel="stylesheet"
+        />
+
+        <!-- Reset css file -->
+        <link rel="stylesheet" href="./css/reset.css" />
+
+        <!-- Style css file -->
+        <link rel="stylesheet" href="./css/style.css" />
+
+        <!-- Product list flex css file -->
+        <link rel="stylesheet" href="./css/product-list.css" />
+    </head>
+    <body>
+        <!-- site-wrapper -->
+        <div class="site-wrapper">
+            <!-- site-header -->
+            <header class="site-header">
+                <div class="site-container">
+                    <div class="site-header__bar">
+                        <!-- Logo -->
+                        <a href="./index.html" class="site-header__brand logo">
+                            <img src="./img/img-f8-logo.png" alt="Website logo" class="logo__img">
+                        </a><!-- /END Logo -->
+
+                        <nav id="site-navigation" class="site-header__nav">
+                            <ul class="site-header__nav-list">
+
+                                <li class="site-header__nav-item">
+                                    <a href="./" class="site-header__nav-link">
+                                        Trang chủ
+                                    </a>
+                                </li>
+
+                                <li class="site-header__nav-item">
+                                    <a href="./cv-flex.html" class="site-header__nav-link">
+                                        CV Flexbox
+                                    </a>
+                                </li>
+
+                                <li class="site-header__nav-item">
+                                    <a href="./pricing-flex.html" class="site-header__nav-link">
+                                        Pricing Table
+                                    </a>
+                                </li>
+
+                                <li class="site-header__nav-item">
+                                    <a href="./product-list.html" class="site-header__nav-link" aria-current="page">
+                                        Danh sách sản phẩm
+                                    </a>
+                                </li>
+
+                                <li class="site-header__nav-item">
+                                    <a href="./register-layout.html" class="site-header__nav-link">
+                                        Login – Register
+                                    </a>
+                                </li>
+
+                                <li class="site-header__nav-item">
+                                    <a href="./froggy.html" class="site-header__nav-link">
+                                        Froggy Pro
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </nav>
+
+                        <!-- Header Action -->
+                        <div class="site-header__actions">
+                            <button
+                                    type="button"
+                                    class="site-header__menu-toggle"
+                                    aria-expanded="false"
+                                    aria-controls="site-navigation"
+                            >
+                                <span class="site-header__menu-toggle-bars" aria-hidden="true"></span>
+                                <span class="site-header__menu-toggle-label">Menu</span>
+                            </button>
+                        </div><!-- /END Header Action -->
+
+                    </div>
+                </div>
+            </header><!-- /END site-header -->
+
+            <!-- site-main -->
+            <main class="site-main">
+                <div class="site-container">
+                    <!-- site-product -->
+                    <div class="site-products">
+                        <!-- site-section-header -->
+                        <div class="site-section-header">
+                            <p class="site-section-header__eyebrow">
+                                Thực đơn
+                            </p>
+
+                            <h1 class="site-section-header__title">
+                                Khám phá hương vị
+                                <span class="site-section-header__highlight">
+                                    từ thiên nhiên
+                                </span>
+                            </h1>
+
+                            <p class="site-section-header__description">
+                                Một chút bình yên trong từng ngụm trà,
+                                trọn vẹn hương vị trong từng khoảnh khắc.
+                            </p>
+                        </div><!-- /END site-section-header -->
+
+                        <!-- site-products__toolbar -->
+                        <div class="site-products__toolbar">
+                            <h2 class="site-products__heading">
+                                Thức uống nổi bật
+                            </h2>
+                            <span class="site-products__count">
+                                9 sản phẩm
+                            </span>
+                        </div><!-- /END site-products__toolbar -->
+
+                        <!-- site-products__list -->
+                        <div class="site-products__list">
+                            <!-- site-product-card -->
+                            <div class="site-product-card">
+                                <div class="site-product-card__body">
+                                    <div class="site-product-card__media">
+                                        <img
+                                                src="./img/products/img-cafe-sua-da-thumbnail.jpg"
+                                                alt="Ly cà phê sữa đá"
+                                                class="site-product-card__image"
+                                        />
+                                    </div>
+                                    <div class="site-product-card__content">
+                                        <span class="site-product-card__category">Cà phê</span>
+                                        <h3 class="site-product-card__title">
+                                            Cà phê sữa đá
+                                        </h3>
+                                        <p class="site-product-card__description">
+                                            Cà phê phin truyền thống đậm đà hòa quyện cùng sữa đặc.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="site-product-card__meta">
+                                    <span>500 ml</span>
+                                    <span aria-label="Đánh giá 4.9 trên 5 sao">★ 4.9 (128)</span>
+                                </div>
+                                <div class="site-product-card__footer">
+                                    <span class="site-product-card__price">35.000đ</span>
+                                    <div class="site-product-card__actions">
+                                        <button type="button" class="site-product-card__buy" aria-label="Mua ngay cà phê sữa đá">
+                                            <span aria-hidden="true">+</span>
+                                            Mua ngay
+                                        </button>
+                                        <button type="button" class="site-product-card__favorite" aria-label="Yêu thích cà phê sữa đá">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div><!-- /END site-product-card -->
+
+                            <!-- site-product-card -->
+                            <div class="site-product-card">
+                                <div class="site-product-card__body">
+                                    <div class="site-product-card__media">
+                                        <img
+                                                src="./img/products/img-tra-dao-cam-xa-thumbnail.jpg"
+                                                alt="Ly trà đào cam sả"
+                                                class="site-product-card__image"
+                                        />
+                                    </div>
+                                    <div class="site-product-card__content">
+                                        <span class="site-product-card__category">Trà trái cây</span>
+                                        <h3 class="site-product-card__title">
+                                            Ly trà đào cam sả
+                                        </h3>
+                                        <p class="site-product-card__description">
+                                            Vị đào ngọt dịu kết hợp cam tươi và hương sả thanh mát.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="site-product-card__meta">
+                                    <span>500 ml</span>
+                                    <span aria-label="Đánh giá 4.8 trên 5 sao">★ 4.8 (96)</span>
+                                </div>
+                                <div class="site-product-card__footer">
+                                    <span class="site-product-card__price">45.000đ</span>
+                                    <div class="site-product-card__actions">
+                                        <button type="button" class="site-product-card__buy" aria-label="Mua ngay trà đào cam sả">
+                                            <span aria-hidden="true">+</span>
+                                            Mua ngay
+                                        </button>
+                                        <button type="button" class="site-product-card__favorite" aria-label="Yêu thích trà đào cam sả">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div><!-- /END site-product-card -->
+
+                            <!-- site-product-card -->
+                            <div class="site-product-card">
+                                <div class="site-product-card__body">
+                                    <div class="site-product-card__media">
+                                        <img
+                                                src="./img/products/img-matcha-latte-thumbnail.jpg"
+                                                alt="Ly Matcha Latte"
+                                                class="site-product-card__image"
+                                        />
+                                    </div>
+                                    <div class="site-product-card__content">
+                                        <span class="site-product-card__category">Matcha</span>
+                                        <h3 class="site-product-card__title">
+                                            Ly Matcha Latte
+                                        </h3>
+                                        <p class="site-product-card__description">
+                                            Matcha nguyên chất hòa quyện cùng sữa tươi thơm béo.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="site-product-card__meta">
+                                    <span>500 ml</span>
+                                    <span aria-label="Đánh giá 4.9 trên 5 sao">★ 4.9 (115)</span>
+                                </div>
+                                <div class="site-product-card__footer">
+                                    <span class="site-product-card__price">55.000đ</span>
+                                    <div class="site-product-card__actions">
+                                        <button type="button" class="site-product-card__buy" aria-label="Mua ngay Matcha Latte">
+                                            <span aria-hidden="true">+</span>
+                                            Mua ngay
+                                        </button>
+                                        <button type="button" class="site-product-card__favorite" aria-label="Yêu thích Matcha Latte">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div><!-- /END site-product-card -->
+
+                            <!-- site-product-card -->
+                            <div class="site-product-card">
+                                <div class="site-product-card__body">
+                                    <div class="site-product-card__media">
+                                        <img
+                                                src="./img/products/img-tra-sua-olong-thumbnail.jpeg"
+                                                alt="Ly trà sữa ô long"
+                                                class="site-product-card__image"
+                                        />
+                                    </div>
+                                    <div class="site-product-card__content">
+                                        <span class="site-product-card__category">Trà sữa</span>
+                                        <h3 class="site-product-card__title">
+                                            Ly trà sữa ô long
+                                        </h3>
+                                        <p class="site-product-card__description">
+                                            Hương trà ô long đậm đà kết hợp vị sữa béo nhẹ.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="site-product-card__meta">
+                                    <span>500 ml</span>
+                                    <span aria-label="Đánh giá 4.8 trên 5 sao">★ 4.8 (87)</span>
+                                </div>
+                                <div class="site-product-card__footer">
+                                    <span class="site-product-card__price">45.000đ</span>
+                                    <div class="site-product-card__actions">
+                                        <button type="button" class="site-product-card__buy" aria-label="Mua ngay trà sữa ô long">
+                                            <span aria-hidden="true">+</span>
+                                            Mua ngay
+                                        </button>
+                                        <button type="button" class="site-product-card__favorite" aria-label="Yêu thích trà sữa ô long">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div><!-- /END site-product-card -->
+
+                            <!-- site-product-card -->
+                            <div class="site-product-card">
+                                <div class="site-product-card__body">
+                                    <div class="site-product-card__media">
+                                        <img
+                                                src="./img/products/img-cafe-muoi-thumbnail.png"
+                                                alt="Ly cà phê muối"
+                                                class="site-product-card__image"
+                                        />
+                                    </div>
+                                    <div class="site-product-card__content">
+                                        <span class="site-product-card__category">Cà phê</span>
+                                        <h3 class="site-product-card__title">
+                                            Ly cà phê muối
+                                        </h3>
+                                        <p class="site-product-card__description">
+                                            Cà phê đậm vị kết hợp lớp kem muối mềm mịn.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="site-product-card__meta">
+                                    <span>350 ml</span>
+                                    <span aria-label="Đánh giá 4.9 trên 5 sao">★ 4.9 (156)</span>
+                                </div>
+                                <div class="site-product-card__footer">
+                                    <span class="site-product-card__price">39.000đ</span>
+                                    <div class="site-product-card__actions">
+                                        <button type="button" class="site-product-card__buy" aria-label="Mua ngay cà phê muối">
+                                            <span aria-hidden="true">+</span>
+                                            Mua ngay
+                                        </button>
+                                        <button type="button" class="site-product-card__favorite" aria-label="Yêu thích cà phê muối">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div><!-- /END site-product-card -->
+
+                            <!-- site-product-card -->
+                            <div class="site-product-card">
+                                <div class="site-product-card__body">
+                                    <div class="site-product-card__media">
+                                        <img
+                                                src="./img/products/img-tra-vai-lai-thumbnail.webp"
+                                                alt="Ly trà vải hoa lài"
+                                                class="site-product-card__image"
+                                        />
+                                    </div>
+                                    <div class="site-product-card__content">
+                                        <span class="site-product-card__category">Trà trái cây</span>
+                                        <h3 class="site-product-card__title">
+                                            Ly trà vải hoa lài
+                                        </h3>
+                                        <p class="site-product-card__description">
+                                            Vải ngọt thanh kết hợp hương hoa lài tự nhiên.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="site-product-card__meta">
+                                    <span>500 ml</span>
+                                    <span aria-label="Đánh giá 4.7 trên 5 sao">★ 4.7 (76)</span>
+                                </div>
+                                <div class="site-product-card__footer">
+                                    <span class="site-product-card__price">49.000đ</span>
+                                    <div class="site-product-card__actions">
+                                        <button type="button" class="site-product-card__buy" aria-label="Mua ngay trà vải hoa lài">
+                                            <span aria-hidden="true">+</span>
+                                            Mua ngay
+                                        </button>
+                                        <button type="button" class="site-product-card__favorite" aria-label="Yêu thích trà vải hoa lài">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div><!-- /END site-product-card -->
+
+                            <!-- site-product-card -->
+                            <div class="site-product-card">
+                                <div class="site-product-card__body">
+                                    <div class="site-product-card__media">
+                                        <img
+                                                src="./img/products/img-tra-sua-tran-chau-duong-den-thumbnail.jpg"
+                                                alt="Ly trà sữa trân châu"
+                                                class="site-product-card__image"
+                                        />
+                                    </div>
+                                    <div class="site-product-card__content">
+                                        <span class="site-product-card__category">Trà sữa</span>
+                                        <h3 class="site-product-card__title">
+                                            Ly trà sữa trân châu
+                                        </h3>
+                                        <p class="site-product-card__description">
+                                            Trà sữa truyền thống cùng trân châu mềm dẻo.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="site-product-card__meta">
+                                    <span>500 ml</span>
+                                    <span aria-label="Đánh giá 4.9 trên 5 sao">★ 4.9 (210)</span>
+                                </div>
+                                <div class="site-product-card__footer">
+                                    <span class="site-product-card__price">35.000đ</span>
+                                    <div class="site-product-card__actions">
+                                        <button type="button" class="site-product-card__buy" aria-label="Mua ngay trà sữa trân châu">
+                                            <span aria-hidden="true">+</span>
+                                            Mua ngay
+                                        </button>
+                                        <button type="button" class="site-product-card__favorite" aria-label="Yêu thích trà sữa trân châu">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div><!-- /END site-product-card -->
+
+                            <!-- site-product-card -->
+                            <div class="site-product-card">
+                                <div class="site-product-card__body">
+                                    <div class="site-product-card__media">
+                                        <img
+                                                src="./img/products/img-tra-dau-tay-cam-da-xay-thumbnail.webp"
+                                                alt="Ly Dâu Tây Cam Đá Tuyết đá xay"
+                                                class="site-product-card__image"
+                                        />
+                                    </div>
+                                    <div class="site-product-card__content">
+                                        <span class="site-product-card__category">Đá xay</span>
+                                        <h3 class="site-product-card__title">
+                                            Ly dâu tây cam đá tuyết đá xay
+                                        </h3>
+                                        <p class="site-product-card__description">
+                                            Dâu tây chua ngọt kết hợp với cam hòa quyện cùng sữa và đá xay mịn.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="site-product-card__meta">
+                                    <span>500 ml</span>
+                                    <span aria-label="Đánh giá 4.8 trên 5 sao">★ 4.8 (92)</span>
+                                </div>
+                                <div class="site-product-card__footer">
+                                    <span class="site-product-card__price">55.000đ</span>
+                                    <div class="site-product-card__actions">
+                                        <button type="button" class="site-product-card__buy" aria-label="Mua ngay dâu tây cam đá tuyết">
+                                            <span aria-hidden="true">+</span>
+                                            Mua ngay
+                                        </button>
+                                        <button type="button" class="site-product-card__favorite" aria-label="Yêu thích dâu tây cam đá tuyết">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div><!-- /END site-product-card -->
+
+                            <!-- site-product-card -->
+                            <div class="site-product-card">
+                                <div class="site-product-card__body">
+                                    <div class="site-product-card__media">
+                                        <img
+                                                src="./img/products/img-olong-nguyen-ban-thumbnail.jpeg"
+                                                alt="Ly trà ô long nguyên bản"
+                                                class="site-product-card__image"
+                                        />
+                                    </div>
+                                    <div class="site-product-card__content">
+                                        <span class="site-product-card__category">Trà nguyên bản</span>
+                                        <h3 class="site-product-card__title">
+                                            Ly trà ô long nguyên bản
+                                        </h3>
+                                        <p class="site-product-card__description">
+                                            Hương trà tự nhiên, vị thanh dịu và hậu ngọt nhẹ.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="site-product-card__meta">
+                                    <span>500 ml</span>
+                                    <span aria-label="Đánh giá 4.8 trên 5 sao">★ 4.8 (68)</span>
+                                </div>
+                                <div class="site-product-card__footer">
+                                    <span class="site-product-card__price">35.000đ</span>
+                                    <div class="site-product-card__actions">
+                                        <button type="button" class="site-product-card__buy" aria-label="Mua ngay trà ô long nguyên bản">
+                                            <span aria-hidden="true">+</span>
+                                            Mua ngay
+                                        </button>
+                                        <button type="button" class="site-product-card__favorite" aria-label="Yêu thích trà ô long nguyên bản">
+                                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div><!-- /END site-product-card -->
+                        </div><!-- /END site-products__list -->
+
+                    </div><!-- /END site-product -->
+                </div>
+            </main><!-- /END site-main -->
+
+        </div><!-- /END site-wrapper -->
+    </body>
+</html>
