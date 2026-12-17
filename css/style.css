@@ -114,20 +114,25 @@
     /* Buttons */
     --site-btn-py: 12px;
     --site-btn-px: 20px;
+    --site-btn-min-height: 48px;
     --site-btn-radius: var(--site-radius-sm);
     --site-btn-fw: var(--site-fw-medium);
     --site-btn-transform: none;
 
-    --site-btn-primary-bg: #1c8b42;
+    --site-btn-primary-bg: #19843e;
     --site-btn-primary-fg: #ffffff;
     --site-btn-primary-hover-bg: #146b33;
     --site-btn-primary-hover-fg: #ffffff;
+    --site-btn-primary-active-bg: #0e4d24;
 
     /* Forms */
     --site-form-bg: var(--site-color-bg);
     --site-form-border: #7c8a80;
     --site-form-radius: var(--site-radius-sm);
     --site-form-label-fw: var(--site-fw-semibold);
+    --site-form-control-height: 48px;
+    --site-form-check-size: 18px;
+    --site-form-gap: var(--site-space-md);
 
     /* Accessibility */
     --site-focus-color: var(--site-color-accent);
@@ -332,6 +337,14 @@ textarea {
     &:focus-visible {
         outline-offset: 1px;
     }
+
+    &:user-valid {
+        border-color: var(--site-color-success);
+    }
+
+    &:user-invalid {
+        border-color: var(--site-color-error);
+    }
 }
 
 textarea {
@@ -352,6 +365,87 @@ label {
 
 
 /* ========================================
+   Form Components
+======================================== */
+
+/* Form Layout */
+.site-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-form-gap);
+}
+
+
+/* Form Group */
+.site-form-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+
+    &:has(> .site-form-group__control:required)
+    > .site-form-group__label::after {
+        content: " *";
+        color: var(--site-color-error);
+    }
+
+    &:focus-within > .site-form-group__label {
+        color: var(--site-focus-color);
+    }
+
+    &:has(> .site-form-group__control:user-invalid)
+    > .site-form-group__label {
+        color: var(--site-color-error);
+    }
+}
+
+
+/* Form Control */
+.site-form-group__control {
+    min-height: var(--site-form-control-height);
+}
+
+
+/* Form Hint */
+.site-form-group__hint {
+    margin: var(--site-space-xs) 0 0;
+    color: var(--site-color-text-muted);
+    font-size: 1.4rem;
+}
+
+
+/* Form Check */
+.site-form-check {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--site-space-sm);
+    margin: 0;
+    color: var(--site-color-text-muted);
+    font-weight: var(--site-fw-regular);
+    cursor: pointer;
+
+    > :is(input[type="checkbox"], input[type="radio"]) {
+        flex-shrink: 0;
+        width: var(--site-form-check-size);
+        height: var(--site-form-check-size);
+        margin: 3px 0 0;
+        cursor: pointer;
+    }
+
+    &:has(> input:user-invalid) {
+        color: var(--site-color-error);
+    }
+
+    &:has(> input:disabled) {
+        cursor: not-allowed;
+    }
+
+    > input:disabled {
+        cursor: not-allowed;
+    }
+}
+
+
+/* ========================================
    Form States
 ======================================== */
 
@@ -367,6 +461,57 @@ select:disabled,
 textarea:disabled {
     cursor: not-allowed;
     opacity: 0.65;
+}
+
+
+/* ========================================
+   Button Components
+======================================== */
+
+.site-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--site-space-sm);
+    min-height: var(--site-btn-min-height);
+    padding: var(--site-btn-py) var(--site-btn-px);
+    border: 1px solid transparent;
+    border-radius: var(--site-btn-radius);
+    background: transparent;
+    color: inherit;
+    font-weight: var(--site-btn-fw);
+    text-align: center;
+    text-decoration: none;
+    text-transform: var(--site-btn-transform);
+    cursor: pointer;
+    transition:
+            background-color var(--site-transition-fast),
+            border-color var(--site-transition-fast),
+            color var(--site-transition-fast);
+}
+
+
+/* Primary Button */
+.site-btn--primary {
+    background: var(--site-btn-primary-bg);
+    color: var(--site-btn-primary-fg);
+
+    &:not(:disabled):hover {
+        background: var(--site-btn-primary-hover-bg);
+        color: var(--site-btn-primary-hover-fg);
+    }
+
+    &:not(:disabled):active {
+        background: var(--site-btn-primary-active-bg);
+        color: var(--site-btn-primary-fg);
+    }
+}
+
+
+/* Full-width Button */
+.site-btn--block {
+    display: flex;
+    width: 100%;
 }
 
 
@@ -532,11 +677,6 @@ textarea:disabled {
     background: transparent;
     color: inherit;
     cursor: pointer;
-}
-
-.site-header__menu-toggle:focus-visible {
-    outline: var(--site-focus-width) solid var(--site-focus-color);
-    outline-offset: var(--site-focus-offset);
 }
 
 /* Hamburger Icon Bars */
