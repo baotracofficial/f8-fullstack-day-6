@@ -1,0 +1,52 @@
+/* ========================================
+   Froggy Pro
+======================================== */
+.site-froggy {
+    padding-block: var(--site-space-2xl);
+}
+
+.froggy-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: var(--site-space-lg);
+}
+
+.froggy-card {
+    margin: 0;
+    padding: var(--site-space-md);
+    border: 1px solid var(--site-color-border);
+    border-radius: var(--site-radius-lg);
+    background-color: var(--site-color-bg-alt);
+}
+
+.froggy-card__img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--site-radius-md);
+}
+
+.froggy-card__caption {
+    margin-top: var(--site-space-sm);
+    text-align: center;
+    font-weight: var(--site-fw-semibold);
+    color: var(--site-color-heading);
+}
+
+/* ========================================
+   Responsive for Desktop (>= 992px)
+======================================== */
+@media (min-width: 992px) {
+    .froggy-gallery {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: stretch;
+    }
+
+    .froggy-card {
+        flex: 0 0 calc(50% - var(--site-space-lg) / 2);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+}
