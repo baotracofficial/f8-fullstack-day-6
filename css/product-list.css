@@ -260,6 +260,15 @@
 }
 
 /* ========================================
+   Responsive for Tablet (>= 768px)
+======================================== */
+@media (min-width: 768px) {
+    .site-product-card {
+        flex-basis: calc((100% - var(--site-gap)) / 2);
+    }
+}
+
+/* ========================================
    Responsive for Desktop (>= 992px)
 ======================================== */
 @media (min-width: 992px) {
